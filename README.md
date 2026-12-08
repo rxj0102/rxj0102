@@ -4,13 +4,13 @@ MS in Quantitative Finance and Risk Management at Temple University (Fox), May 2
 
 I test ideas on free data and report what holds up, including when nothing does. Every number in these READMEs is written by code in the repo, and CI fails if the page and the results disagree.
 
-**Start here.** [behavioral-pricing-kernel](https://github.com/rxj0102/behavioral-pricing-kernel) for research: four hypotheses written down before any estimation, a log of every specification run, and all four reported as not supported. [Portfolio-VaR](https://github.com/rxj0102/Portfolio-VaR) for risk: ten models re-estimated on past data only and scored on 25 years they had not seen, next to the in-sample shortcut that makes them look better than they are.
+**Start here.** [behavioral-pricing-kernel](https://github.com/rxj0102/behavioral-pricing-kernel) for research: four hypotheses written down before any estimation, a log of every specification run, all four reported as not supported, and a later audit that caught a Monte Carlo flaw reversing its own model ranking. [Portfolio-VaR](https://github.com/rxj0102/Portfolio-VaR) for risk: ten models re-estimated on past data only and scored on 25 years they had not seen, next to the in-sample shortcut that makes them look better than they are.
 
 ### Research
 
 | Repo | Question | Answer |
 |---|---|---|
-| [behavioral-pricing-kernel](https://github.com/rxj0102/behavioral-pricing-kernel) | Is the option-implied pricing kernel behavioral? | Pre-registered on 815 densities: none of four hypotheses supported |
+| [behavioral-pricing-kernel](https://github.com/rxj0102/behavioral-pricing-kernel) | Is the option-implied pricing kernel behavioral? | Pre-registered on 815 densities: none of four hypotheses supported; a later audit found a simulation flaw, and once fixed, loss-dependent risk aversion beats probability weighting |
 | [Portfolio-VaR](https://github.com/rxj0102/Portfolio-VaR) | Which VaR models survive a walk-forward backtest? | GJR-GARCH-t at lag one; none under the Dynamic Quantile test, over 6,474 days |
 | [var-confidence-audit](https://github.com/rxj0102/var-confidence-audit) | Do banks' trading VaR models hold their stated confidence? | 106 bank-years of 10-K backtests: far too cautious on average, about 2.5 times too many 99% exceptions in 2007, 2008 and 2020 |
 | [13f-timestamp-alpha](https://github.com/rxj0102/13f-timestamp-alpha) | Do hedge funds hide their best ideas in confidential 13F filings? | No: hidden and shown positions earn the same (t 0.10) |
