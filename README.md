@@ -34,4 +34,4 @@ Pricing and volatility libraries (stochastic, rough and local volatility, rates,
 
 Most of this code was written with Claude Code, and the commits say so. I set the question, the data and the pass or fail rule before results exist, and every README number is written by code that CI checks. Checking the output against closed forms, benchmarks and second implementations found and fixed over 20 real bugs, each in its own pull request with before and after numbers.
 
-GitHub: [rxj0102](https://github.com/rxj0102) · Site: [rxj0102.github.io](https://rxj0102.github.io)
+**Contact.** Looking for risk quant, quant analytics and quant research roles from May 2027. [rajvardhanjadhav124@gmail.com](mailto:rajvardhanjadhav124@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rajvardhan-jadhav-03b201228) · [rxj0102.github.io](https://rxj0102.github.io)
