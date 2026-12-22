@@ -18,6 +18,15 @@ I test ideas on free data and report what holds up, including when nothing does.
 | [options-vol-surface](https://github.com/rxj0102/options-vol-surface) | Does VIX overstate the volatility that follows? | Yes: above realized volatility in 84% of 21 day periods since 1995, by 4.1 vol points on average, yet no worse a forecast than GARCH |
 | [factor-research](https://github.com/rxj0102/factor-research) | How much does survivorship bias inflate factor returns? | Rebuilding S&P 500 membership cuts the size spread from 12.5% to 5.7% a year |
 
+### Finance and investing
+
+| Repo | What it is | Evidence |
+|---|---|---|
+| [corporate-fpa-toolkit](https://github.com/rxj0102/corporate-fpa-toolkit) | Excel model of Five Below from its 10-Ks: three statements, DCF, comparables, credit view and a one-page memo | Ties to the filings every year; a separate Python version matches it to the cent |
+| [buyout-underwriting-toolkit](https://github.com/rxj0102/buyout-underwriting-toolkit) | LBO in Excel and Python, synthetic target | The two versions agree year by year; the stress case loses about 83% of the equity |
+| [structured-credit-cashflow-model](https://github.com/rxj0102/structured-credit-cashflow-model) | Loan pool, tranche waterfall and loss simulation, synthetic data | Letting loans pay down cuts the mezzanine expected loss from about 45% to 12% |
+| [retail-analytics-dashboard](https://github.com/rxj0102/retail-analytics-dashboard) | SQL cleaning and reporting on messy sales data, synthetic | Finds a one-week store outage that monthly totals hide |
+
 ### Systems
 
 | Repo | What it is | Evidence |
@@ -34,4 +43,4 @@ Pricing and volatility libraries (stochastic, rough and local volatility, rates,
 
 Most of this code was written with Claude Code, and the commits say so. I set the question, the data and the pass or fail rule before results exist, and every README number is written by code that CI checks. Checking the output against closed forms, benchmarks and second implementations found and fixed over 20 real bugs, each in its own pull request with before and after numbers.
 
-**Contact.** Looking for risk quant, quant analytics and quant research roles from May 2027. [rajvardhanjadhav124@gmail.com](mailto:rajvardhanjadhav124@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rajvardhan-jadhav-03b201228) · [rxj0102.github.io](https://rxj0102.github.io)
+**Contact.** Looking for risk, quant analytics, investment and financial analyst roles from May 2027. [rajvardhanjadhav124@gmail.com](mailto:rajvardhanjadhav124@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rajvardhan-jadhav-03b201228) · [rxj0102.github.io](https://rxj0102.github.io)
