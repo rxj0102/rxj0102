@@ -41,6 +41,7 @@ I test ideas on free data and report what holds up, including when nothing does.
 | [hft](https://github.com/rxj0102/hft) | C++20 tick-to-trade engine | Back-to-back replay understates latency: a quiet tick takes 94 ns back to back and 531 ns at 1 ms spacing. On a real Nasdaq ITCH day its book matches a separate Python rebuild from the raw feed at every update |
 | [limit-order-book-matching-engine](https://github.com/rxj0102/limit-order-book-matching-engine) | C++20 order book and replay | A full real Nasdaq ITCH day: top of book identical to a separate Python rebuild from the raw feed at 2.6 million updates |
 | [sentinel](https://github.com/rxj0102/sentinel) | Signal platform with a locked holdout | None of four locked signals confirmed out of sample |
+| [alphaledger](https://github.com/rxj0102/alphaledger) | Research integrity layer for AI agents that search for alpha: every test goes through a gateway into a signed ledger, with a hidden holdout and Sharpe ratios deflated for what was tried | On 40 synthetic markets, a blind agent testing 100 signals got a real edge certified on 50% of the markets that had one, against 95% for 6 hypotheses written down in advance, and nothing was certified on noise |
 
 ### Libraries
 
