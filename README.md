@@ -6,6 +6,13 @@ I test ideas on free data and report what holds up, including when nothing does.
 
 **Start here.** [behavioral-pricing-kernel](https://github.com/rxj0102/behavioral-pricing-kernel) for research: four hypotheses written down before any estimation, a log of every specification run, and all four reported as not supported. [Portfolio-VaR](https://github.com/rxj0102/Portfolio-VaR) for risk: ten models re-estimated on past data only and scored on 25 years they had not seen, next to the in-sample shortcut that makes them look better than they are.
 
+### Open source
+
+| Project | Merged fix |
+|---|---|
+| [NautilusTrader](https://github.com/nautechsystems/nautilus_trader/pull/5844) | Kalshi data adapter: market refreshes no longer stall live WebSocket data |
+| [edgartools](https://github.com/dgunning/edgartools/pull/2102) | SEC filings: XBRL.from_directory() now parses only XBRL instance files |
+
 ### Research
 
 | Repo | Question | Answer |
