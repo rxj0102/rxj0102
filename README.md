@@ -2,11 +2,24 @@
 
 MS in Quantitative Finance and Risk Management at Temple University (Fox), May 2027. B.Tech in Computer Science, NIT Warangal.
 
-I test ideas on free data and report what holds up, including when nothing does. Every number in these READMEs is written by code in the repo, and CI fails if the page and the results disagree.
+I test ideas on free data and report what holds up, including when nothing does. I also rank in the top 10% of six quant contests set by CFM, QRT and Crédit Agricole Assurances. Every number in these READMEs is written by code in the repo, and CI fails if the page and the results disagree.
 
 **Start here.** [behavioral-pricing-kernel](https://github.com/rxj0102/behavioral-pricing-kernel) for research: four hypotheses written down before any estimation, a log of every specification run, all four reported as not supported, and a later audit that caught a Monte Carlo flaw reversing its own model ranking. [Portfolio-VaR](https://github.com/rxj0102/Portfolio-VaR) for risk: ten models re-estimated on past data only and scored on 25 years they had not seen, next to the in-sample shortcut that makes them look better than they are.
 
-**Full write-ups.** [Quanter](https://quanter-site.vercel.app) has case studies that cover why I chose each question, the data, the problems I ran into and what it achieved. Start with [the machine learning strategy that lost to equal weight](https://quanter-site.vercel.app/research/ml-views-multi-asset).
+**Full write-ups.** [Quanter](https://quanter-site.vercel.app) has case studies that cover why I chose each question, the data, the problems I ran into and what it achieved. Start with [what happens if you only chase the highest return](https://quanter-site.vercel.app/research/highest-return).
+
+### Competitions
+
+Public leaderboards of Challenge Data (ENS, Paris), entered solo, read on December 31, 2026. [How each entry works, and what to be careful about](https://quanter-site.vercel.app/competitions).
+
+| Contest | Set by | Rank |
+|---|---|---|
+| Insurance premium prediction | Crédit Agricole Assurances | 2 of 426 |
+| Liquid asset performance | QRT | 7 of 514 |
+| Auction volume prediction | CFM | 6 of 234 |
+| Guess the stock | CFM | 15 of 236 |
+| End-of-day stock moves | CFM | 22 of 305 |
+| Volatility prediction | CFM | 2 of 24 |
 
 ### Open source
 
@@ -23,6 +36,7 @@ I test ideas on free data and report what holds up, including when nothing does.
 | [Portfolio-VaR](https://github.com/rxj0102/Portfolio-VaR) | Which VaR models survive a walk-forward backtest? | GJR-GARCH-t at lag one; none under the Dynamic Quantile test, over 6,474 days |
 | [Alpha-Engine](https://github.com/rxj0102/Alpha-Engine) | Does a machine learning forecast beat equal weight across 13 assets? | No: Sharpe ratio 0.56 against 0.60 over 30 years out of sample. The ranking skill was real (t 2.4) but trading costs used it up and it faded after 2010 |
 | [var-confidence-audit](https://github.com/rxj0102/var-confidence-audit) | Do banks' trading VaR models hold their stated confidence? | 106 bank-years of 10-K backtests: far too cautious on average, about 2.5 times too many 99% exceptions in 2007, 2008 and 2020 |
+| [index-drift-alpha](https://github.com/rxj0102/index-drift-alpha) | Can you trade a stock joining the S&P 400? | It opens 6.6% above the market the next morning (t 17.6, since 2020), and nothing is left to trade after that open |
 | [13f-timestamp-alpha](https://github.com/rxj0102/13f-timestamp-alpha) | Do hedge funds hide their best ideas in confidential 13F filings? | No: hidden and shown positions earn the same (t 0.10) |
 | [congressional-trading-alpha](https://github.com/rxj0102/congressional-trading-alpha) | Can outsiders profit by copying Congress members' disclosed trades? | No: 37,096 House trades from official filings earn nothing after disclosure (t -0.8) and late filings point the wrong way; 7,850 Senate trades show nothing that survives a multiple-testing correction |
 | [options-vol-surface](https://github.com/rxj0102/options-vol-surface) | Does VIX overstate the volatility that follows? | Yes: above realized volatility in 84% of 21 day periods since 1995, by 4.1 vol points on average, yet no worse a forecast than GARCH |
