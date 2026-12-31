@@ -6,6 +6,8 @@ I test ideas on free data and report what holds up, including when nothing does.
 
 **Start here.** [behavioral-pricing-kernel](https://github.com/rxj0102/behavioral-pricing-kernel) for research: four hypotheses written down before any estimation, a log of every specification run, all four reported as not supported, and a later audit that caught a Monte Carlo flaw reversing its own model ranking. [Portfolio-VaR](https://github.com/rxj0102/Portfolio-VaR) for risk: ten models re-estimated on past data only and scored on 25 years they had not seen, next to the in-sample shortcut that makes them look better than they are.
 
+**Full write-ups.** [Quanter](https://quanter-site.vercel.app) has case studies that cover why I chose each question, the data, the problems I ran into and what it achieved. Start with [the machine learning strategy that lost to equal weight](https://quanter-site.vercel.app/research/ml-views-multi-asset).
+
 ### Open source
 
 | Project | Merged fix |
@@ -19,6 +21,7 @@ I test ideas on free data and report what holds up, including when nothing does.
 |---|---|---|
 | [behavioral-pricing-kernel](https://github.com/rxj0102/behavioral-pricing-kernel) | Is the option-implied pricing kernel behavioral? | Pre-registered on 815 densities: none of four hypotheses supported; a later audit found a simulation flaw, and once fixed, loss-dependent risk aversion beats probability weighting |
 | [Portfolio-VaR](https://github.com/rxj0102/Portfolio-VaR) | Which VaR models survive a walk-forward backtest? | GJR-GARCH-t at lag one; none under the Dynamic Quantile test, over 6,474 days |
+| [Alpha-Engine](https://github.com/rxj0102/Alpha-Engine) | Does a machine learning forecast beat equal weight across 13 assets? | No: Sharpe ratio 0.56 against 0.60 over 30 years out of sample. The ranking skill was real (t 2.4) but trading costs used it up and it faded after 2010 |
 | [var-confidence-audit](https://github.com/rxj0102/var-confidence-audit) | Do banks' trading VaR models hold their stated confidence? | 106 bank-years of 10-K backtests: far too cautious on average, about 2.5 times too many 99% exceptions in 2007, 2008 and 2020 |
 | [13f-timestamp-alpha](https://github.com/rxj0102/13f-timestamp-alpha) | Do hedge funds hide their best ideas in confidential 13F filings? | No: hidden and shown positions earn the same (t 0.10) |
 | [congressional-trading-alpha](https://github.com/rxj0102/congressional-trading-alpha) | Can outsiders profit by copying Congress members' disclosed trades? | No: 37,096 House trades from official filings earn nothing after disclosure (t -0.8) and late filings point the wrong way; 7,850 Senate trades show nothing that survives a multiple-testing correction |
